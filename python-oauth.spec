@@ -3,10 +3,10 @@
 Summary:	Python module for OAuth
 Name:		python-%{fname}
 Version:	1.0.1
-Release:	21
+Release:	22
 Group:		Development/Python
 License:	ASL 2.0
-Url:		https://code.google.com/p/oauth/
+Url:		https://pypi.org/project/oauth/
 Source0:	http://pypi.python.org/packages/source/o/%{fname}/%{fname}-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	intltool
